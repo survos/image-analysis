@@ -1,0 +1,36 @@
+{
+  "name": "survos/image-analysis",
+  "type": "library",
+  "description": "OpenCV image measurements, classification, QR and ArUco geometry, straightening and paired scans.",
+  "license": "MIT",
+  "keywords": [
+    "opencv",
+    "scan",
+    "aruco",
+    "qr"
+  ],
+  "autoload": {
+    "psr-4": {
+      "Survos\\ImageAnalysis\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Survos\\ImageAnalysis\\Tests\\": "tests/"
+    }
+  },
+  "require": {
+    "php": "^8.4",
+    "ext-mbstring": "*",
+    "psr/log": "^3.0",
+    "symfony/filesystem": "^7.2 || ^8.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^13.0"
+  },
+  "suggest": {
+    "ext-opencv": "Required for pixel operations (survos/opencv-php with OpenCV 5.1)."
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
